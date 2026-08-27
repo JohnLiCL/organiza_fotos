@@ -86,7 +86,7 @@ def obtener_nombre_original(nombre):
     return f"{nombre_base}{ruta_nombre.suffix}"
 
 def organizar_aqui():
-    ext_fotos = {'.jpg', '.jpeg', '.png', '.heic', '.raw', '.tiff', '.webp'}
+    ext_fotos = {'.jpg', '.jpeg', '.png', '.heic', '.raw', '.tiff', '.webp','gif'}
     ext_videos = {'.mp4', '.mov', '.avi', '.mkv', '.wmv', '.flv', '.3gp'}
     extensiones_validas = ext_fotos.union(ext_videos)
     
