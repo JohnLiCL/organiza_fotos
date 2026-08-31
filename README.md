@@ -15,6 +15,7 @@ Script en Python para organizar fotos y videos por fecha, detectar duplicados y 
 - Guarda los duplicados directamente en `Repetidas`.
 - Agrega `_1`, `_2`, etc. cuando ya existe el mismo nombre.
 - Ignora las carpetas ya organizadas y `Repetidas` para no volver a moverlas.
+- Muestra el total de archivos pendientes y el porcentaje de avance durante el proceso.
 - Registra el resultado en `organizador_media.log`.
 - Funciona con rutas locales y unidades de red accesibles desde Windows.
 
@@ -109,6 +110,14 @@ El registro indica el destino real de cada archivo, por ejemplo:
 ```text
 Movido: 20170915_135153_copia.jpg -> Repetidas/20170915_135153_copia.jpg
 ```
+
+También muestra el avance durante la ejecución, por ejemplo:
+
+```text
+Procesando 12/50 (24.0%): 20170915_135153.jpg
+```
+
+Al finalizar informa por separado los archivos detectados, movidos, repetidos y los errores encontrados.
 
 ## Precauciones
 
